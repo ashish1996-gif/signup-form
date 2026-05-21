@@ -1,13 +1,28 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  background-color: #f4f6f9;
+  font-family: Arial, sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.form-control {
+  height: 45px !important;
+  border-radius: 8px !important;
+}
+
+.btn-primary {
+  width: 100%;
+  height: 45px;
+  font-size: 16px;
+  border-radius: 8px !important;
+}
+
+.card {
+  border: none;
+}
+
+@media screen and (max-width: 600px) {
+  .formio-form {
+    font-size: 14px;
+  }
 }
